@@ -1,0 +1,18 @@
+export default {
+  gradientForm: '#A376F1',
+  primary: '#3785FA',
+  white: '#FFFFFF',
+  dark: '#444',
+  bgColor: '#62ccbb',
+  warning: '#FFE300',
+  danger: '#ff4D0c',
+  gray: '#666666',
+  grayLight: '#ccc',
+  black: '#0a0a0a',
+  success: '#b2f594',
+  lightgray: '#F9F9F9',
+  lightblue: '#DFF0FF',
+  orange: '#FFA500',
+  darkGray: '#666666',
+  lightGray: '#F9F9F9',
+};
